@@ -1,0 +1,85 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="1020" cy="140" r="220" fill="#3B82F6" fill-opacity="0.08"/>
+  <circle cx="180" cy="680" r="240" fill="#10B981" fill-opacity="0.08"/>
+
+  <!-- Top App Bar -->
+  <rect x="48" y="40" width="1104" height="64" rx="14" fill="#111827" stroke="#1F2937" stroke-width="2"/>
+  <circle cx="88" cy="72" r="14" fill="url(#accent)"/>
+  <text x="116" y="79" fill="#F9FAFB" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">DocChat AI</text>
+  <rect x="260" y="56" width="142" height="32" rx="16" fill="#064E3B" stroke="#10B981" stroke-opacity="0.4"/>
+  <text x="278" y="77" fill="#34D399" font-family="monospace" font-size="14" font-weight="600">FastAPI · RAG</text>
+  <rect x="850" y="54" width="150" height="36" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="870" y="77" fill="#93C5FD" font-family="monospace" font-size="14" font-weight="600">Credits: 5 Free</text>
+  <rect x="1016" y="54" width="116" height="36" rx="10" fill="#2563EB"/>
+  <text x="1038" y="77" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="600">JWT Auth</text>
+
+  <!-- Left Sidebar: PDF Upload & Documents -->
+  <rect x="48" y="128" width="340" height="632" rx="16" fill="#111827" stroke="#1F2937" stroke-width="2"/>
+  <text x="76" y="170" fill="#E5E7EB" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Your Documents</text>
+  <rect x="76" y="192" width="284" height="126" rx="12" fill="#0B1220" stroke="#3B82F6" stroke-dasharray="6 6" stroke-width="2"/>
+  <text x="132" y="246" fill="#93C5FD" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Upload PDF (Max 10 MB)</text>
+  <text x="102" y="274" fill="#9CA3AF" font-family="monospace" font-size="12">Validated by MIME &amp; file signature</text>
+
+  <rect x="76" y="344" width="284" height="72" rx="12" fill="#1E293B" stroke="#10B981" stroke-width="1.5"/>
+  <text x="96" y="375" fill="#F9FAFB" font-family="system-ui, sans-serif" font-size="15" font-weight="600">system_architecture.pdf</text>
+  <text x="96" y="399" fill="#34D399" font-family="monospace" font-size="12">Indexed · ChromaDB · Top-4 chunks</text>
+
+  <rect x="76" y="432" width="284" height="72" rx="12" fill="#0F172A" stroke="#1F2937"/>
+  <text x="96" y="463" fill="#D1D5DB" font-family="system-ui, sans-serif" font-size="15" font-weight="600">annual_report_2026.pdf</text>
+  <text x="96" y="487" fill="#9CA3AF" font-family="monospace" font-size="12">User-scoped · Private embeddings</text>
+
+  <!-- Tech Badges at bottom left -->
+  <text x="76" y="556" fill="#9CA3AF" font-family="monospace" font-size="12" letter-spacing="1.5">STACK &amp; GUARANTEES</text>
+  <rect x="76" y="576" width="134" height="34" rx="8" fill="#1F2937"/>
+  <text x="94" y="598" fill="#E5E7EB" font-family="monospace" font-size="12">15 REST APIs</text>
+  <rect x="222" y="576" width="138" height="34" rx="8" fill="#1F2937"/>
+  <text x="238" y="598" fill="#E5E7EB" font-family="monospace" font-size="12">SQLAlchemy</text>
+  <rect x="76" y="622" width="134" height="34" rx="8" fill="#1F2937"/>
+  <text x="94" y="644" fill="#E5E7EB" font-family="monospace" font-size="12">PostgreSQL</text>
+  <rect x="222" y="622" width="138" height="34" rx="8" fill="#1F2937"/>
+  <text x="242" y="644" fill="#E5E7EB" font-family="monospace" font-size="12">10 pytest</text>
+  <rect x="76" y="668" width="284" height="38" rx="8" fill="#0F172A" stroke="#334155"/>
+  <text x="96" y="692" fill="#60A5FA" font-family="monospace" font-size="12">Razorpay Test Mode · Webhook Guard</text>
+
+  <!-- Right Main Area: Grounded Chat & Source Excerpts -->
+  <rect x="412" y="128" width="740" height="632" rx="16" fill="#111827" stroke="#1F2937" stroke-width="2"/>
+  <text x="444" y="170" fill="#E5E7EB" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Document Q&amp;A · Gemini + ChromaDB</text>
+
+  <!-- User Message -->
+  <rect x="590" y="204" width="530" height="58" rx="14" fill="#1D4ED8"/>
+  <text x="614" y="239" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16">How does payment verification prevent double crediting?</text>
+
+  <!-- Assistant Answer -->
+  <rect x="444" y="286" width="676" height="214" rx="14" fill="#0B1220" stroke="#1F2937" stroke-width="1.5"/>
+  <text x="470" y="320" fill="#34D399" font-family="monospace" font-size="13" font-weight="700">DOCCHAT AI · ANSWERED STRICTLY FROM YOUR PDF</text>
+  <text x="470" y="354" fill="#E5E7EB" font-family="system-ui, sans-serif" font-size="16">Razorpay orders verify HMAC signatures on callback and webhook</text>
+  <text x="470" y="380" fill="#E5E7EB" font-family="system-ui, sans-serif" font-size="16">events, recording each verified payment in the SQL transaction ledger</text>
+  <text x="470" y="406" fill="#E5E7EB" font-family="system-ui, sans-serif" font-size="16">so duplicate callbacks never credit the user account twice.</text>
+
+  <!-- Cited Source Excerpts -->
+  <rect x="470" y="428" width="624" height="52" rx="10" fill="#111827" stroke="#10B981" stroke-opacity="0.4"/>
+  <text x="488" y="451" fill="#34D399" font-family="monospace" font-size="12" font-weight="700">SOURCE EXCERPT · TOP-4 CHUNK MATCH</text>
+  <text x="488" y="470" fill="#9CA3AF" font-family="monospace" font-size="12">"Page 4 — Transaction ledger checks payment_id uniqueness prior to credit..."</text>
+
+  <!-- Credit Exhaustion 402 Banner -->
+  <rect x="444" y="524" width="676" height="92" rx="14" fill="#1F1215" stroke="#EF4444" stroke-opacity="0.45"/>
+  <text x="470" y="558" fill="#FCA5A5" font-family="monospace" font-size="14" font-weight="700">HTTP 402 PAYMENT REQUIRED · CREDITS SYSTEM</text>
+  <text x="470" y="588" fill="#E5E7EB" font-family="system-ui, sans-serif" font-size="15">5 free questions included per account. Top up seamlessly via Razorpay Checkout.</text>
+
+  <!-- Input Bar -->
+  <rect x="444" y="660" width="560" height="54" rx="12" fill="#0B1220" stroke="#334155"/>
+  <text x="468" y="692" fill="#6B7280" font-family="system-ui, sans-serif" font-size="15">Ask a question about your uploaded PDF...</text>
+  <rect x="1020" y="660" width="100" height="54" rx="12" fill="url(#accent)"/>
+  <text x="1050" y="693" fill="#06281E" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Ask</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" rx="18" fill="#09101C"/>
+  <text x="60" y="72" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="28" font-weight="700">TurfBook — Double-Booking-Proof Slot Architecture</text>
+  <text x="60" y="102" fill="#94A3B8" font-family="monospace" font-size="15">PostgreSQL SELECT FOR UPDATE · APScheduler · Cashfree Sandbox · Alembic · Render</text>
+
+  <!-- Users & Admin -->
+  <rect x="60" y="148" width="248" height="180" rx="14" fill="#111827" stroke="#06B6D4" stroke-width="2"/>
+  <text x="84" y="188" fill="#22D3EE" font-family="monospace" font-size="13" font-weight="700">CLIENTS (HTML · CSS · JS)</text>
+  <text x="84" y="220" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="20" font-weight="700">User &amp; Admin UI</text>
+  <text x="84" y="252" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• Live slot grid &amp; 10m hold timer</text>
+  <text x="84" y="278" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• Revenue chart &amp; CSV export</text>
+  <text x="84" y="304" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• Peak pricing (+30% evening/wknd)</text>
+
+  <path d="M308 238H376" stroke="#475569" stroke-width="3"/>
+  <polygon points="376,231 390,238 376,245" fill="#22D3EE"/>
+
+  <!-- FastAPI Backend -->
+  <rect x="392" y="140" width="380" height="228" rx="14" fill="#111827" stroke="#10B981" stroke-width="2"/>
+  <text x="420" y="180" fill="#34D399" font-family="monospace" font-size="13" font-weight="700">FASTAPI + JWT RBAC</text>
+  <text x="420" y="214" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Booking &amp; Pricing Engine</text>
+  <text x="420" y="248" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• JWT Auth (user / admin roles + bcrypt)</text>
+  <text x="420" y="276" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• 10-min slot holds (max 2 active/user)</text>
+  <text x="420" y="304" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• Tiered cancellation refunds (100/50/0%)</text>
+  <text x="420" y="332" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• Verified with pytest suite</text>
+
+  <!-- Arrows -->
+  <path d="M772 200H850" stroke="#475569" stroke-width="3"/>
+  <polygon points="850,193 864,200 850,207" fill="#FBBF24"/>
+
+  <path d="M772 312H850" stroke="#475569" stroke-width="3"/>
+  <polygon points="850,305 864,312 850,319" fill="#10B981"/>
+
+  <path d="M582 368V444" stroke="#475569" stroke-width="3"/>
+  <polygon points="575,444 582,458 589,444" fill="#38BDF8"/>
+
+  <!-- APScheduler -->
+  <rect x="866" y="140" width="274" height="136" rx="14" fill="#111827" stroke="#F59E0B" stroke-width="2"/>
+  <text x="892" y="176" fill="#FBBF24" font-family="monospace" font-size="13" font-weight="700">BACKGROUND WORKER</text>
+  <text x="892" y="208" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="19" font-weight="700">APScheduler</text>
+  <text x="892" y="236" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Runs every minute</text>
+  <text x="892" y="260" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">FOR UPDATE SKIP LOCKED</text>
+
+  <!-- Cashfree -->
+  <rect x="866" y="298" width="274" height="154" rx="14" fill="#111827" stroke="#10B981" stroke-width="2"/>
+  <text x="892" y="334" fill="#34D399" font-family="monospace" font-size="13" font-weight="700">CASHFREE (SANDBOX)</text>
+  <text x="892" y="366" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="19" font-weight="700">Payments &amp; Refunds</text>
+  <text x="892" y="394" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Idempotent verify + HMAC</text>
+  <text x="892" y="418" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Auto-refund on expired hold</text>
+
+  <!-- PostgreSQL + Alembic -->
+  <rect x="392" y="460" width="380" height="190" rx="14" fill="#111827" stroke="#3B82F6" stroke-width="2"/>
+  <text x="420" y="498" fill="#60A5FA" font-family="monospace" font-size="13" font-weight="700">CONCURRENCY &amp; STORAGE</text>
+  <text x="420" y="530" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="20" font-weight="700">PostgreSQL + SQLAlchemy + Alembic</text>
+  <text x="420" y="564" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• Row locking via SELECT ... FOR UPDATE</text>
+  <text x="420" y="592" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• Partial unique index prevents double booking</text>
+  <text x="420" y="620" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">• Versioned Alembic schema migrations</text>
+</svg>
